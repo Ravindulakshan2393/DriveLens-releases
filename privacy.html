@@ -55,6 +55,25 @@
     choosing a folder does not automatically expose files inside it, and the app
     cannot browse anything you did not select.</p>
 
+  <h2>Why DriveLens does not ask for full Google Drive access</h2>
+  <p>Google classifies full Drive access (<code>drive.readonly</code> or
+  <code>drive</code>) as a <strong>restricted scope</strong>. Using it requires a
+  paid independent security assessment (CASA), Google verification, and it would
+  let an app read <em>every file in your Drive</em>. DriveLens deliberately does
+  not request it.</p>
+  <p>Instead, DriveLens uses the non-sensitive <code>drive.file</code> scope
+  together with <strong>Google's Picker</strong>. The app can only see:</p>
+  <ul>
+    <li>the files and folders <strong>you explicitly pick</strong> in the Picker, and</li>
+    <li>the files and folders <strong>DriveLens itself creates</strong> (for example
+      the compressed copies).</li>
+  </ul>
+  <p>It cannot list, search or read the rest of your Drive, and it cannot see other
+  apps' files. There is <strong>no DriveLens server</strong>: photos and videos move
+  directly between your phone and Google, and access tokens stay in the encrypted
+  store on your device. This is also why the Picker has no "Select all" button —
+  Google does not give apps that list, and DriveLens does not want it.</p>
+
   <h2>2. How the information is used</h2>
   <p>Drive data is used only to provide visible features: thumbnails, the gallery,
   the folder browser, search, the viewer, uploads, downloads and the optional
@@ -74,6 +93,13 @@
       removed first). They are deleted on sign-out.</li>
     <li><strong>The picked-folder index</strong> stores names and Drive IDs only,
       and is removed on sign-out.</li>
+    <li><strong>The compressed-copy index</strong> stores only the names, Drive IDs,
+      sizes and dates of copies DriveLens made, so the Compressed page can list
+      them. Removing an entry forgets it; it never stores file contents.</li>
+    <li><strong>Compressed copies</strong> are written to
+      <code>&lt;your account email&gt;/DriveLens/Compressed Videos|Images</code> in
+      Drive, to <code>DriveLens/Compressed Videos|Images</code> inside a phone
+      folder you approve, or beside the original when you choose that option.</li>
   </ul>
   <p>Local caches, the picked-folder index and offline files are excluded from
   Android cloud backup and device-to-device transfer.</p>
