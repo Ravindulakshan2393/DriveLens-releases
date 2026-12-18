@@ -1,4 +1,4 @@
-# DriveLens — Releases
+# DriveLens - Releases
 
 Public download page and privacy policy for **DriveLens**, an independent Google
 Drive gallery by **Athene Lab**.
@@ -28,7 +28,7 @@ at once. New files are added later with **Add more from Drive**.
 ## Updates
 
 Android does not auto-update sideloaded apps. Install the newer APK over the old
-one — the signing key is unchanged, so your session and settings are kept.
+one - the signing key is unchanged, so your session and settings are kept.
 Release notes list what changed in each version.
 
 ## Verify a download
