@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -24,7 +24,7 @@
 <body>
 <main>
   <h1>DriveLens Privacy Policy</h1>
-  <p class="meta">Effective date: 21 December 2026 · Applies to DriveLens 4.6.x ·
+  <p class="meta">Effective date: 27 December 2026 · Applies to DriveLens 4.7.x ·
     Developer: <strong>Athene Lab</strong></p>
 
   <p>DriveLens ("the app", "we") is an independent gallery and file manager for
@@ -124,6 +124,17 @@
       compressed copies, trash, credits, Pro entitlement cache, hidden folders,
       personalization, portal home pages and cover images) stay in app-private
       storage.</li>
+    <li><strong>Albums summary cache</strong> (DriveLens 4.7.1 and later) is a
+      small per-account file in app-private storage
+      (<code>filesDir/album_cache_&lt;account&gt;.json</code>) that holds only
+      the album id, folder name, cover thumbnail URL and item count of albums
+      already shown in the Albums tab. It lets Albums open immediately and
+      refresh in the background instead of re-scanning your whole Drive every
+      time. It is served without a rescan for at most 5 minutes, then shown
+      first and refreshed; it is wiped on any Drive change made in the app,
+      when picked files change, and on sign-out or account removal. It is
+      excluded from cloud backup and device-to-device transfer and is never
+      sent anywhere.</li>
   </ul>
   <p>Local caches, indexes and offline files are excluded from Android cloud
   backup and device-to-device transfer.</p>
@@ -181,7 +192,8 @@
       <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
     <li><strong>Delete local data:</strong> Settings → Clear downloads /
       Clear thumbnail cache, or Sign out. Removing the encryption portal deletes
-      its vault. Uninstalling the app removes app-private data; files you copied
+      its vault. Signing out also clears the saved Albums summary cache.
+      Uninstalling the app removes app-private data; files you copied
       into the DriveLens folder stay on shared storage until you delete them.</li>
     <li><strong>Remove a granted file or folder:</strong> use Remove access in
       the gallery, or revoke access for DriveLens in your Google Account
