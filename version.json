@@ -1,13 +1,15 @@
 {
-  "schemaVersion": 1,
-  "channels": {
-    "direct": {
-      "versionCode": 61,
-      "versionName": "4.7.2",
-      "minSupportedVersionCode": 50,
-      "downloadUrl": "https://github.com/Ravindulakshan2393/DriveLens-releases/releases/download/v4.7.2/DriveLens-4.7.2-direct.apk",
-      "size": 6725282,
-      "sha256": "8800045ef637d6eefa9ec52cfaecffc33596fa6757f9f6969b2d8b9bbf63297b"
-    }
+  "versionName": "4.7.3",
+  "versionCode": 62,
+  "skip_direct": false,
+  "skip_play": false,
+  "skip_amazon": false,
+  "direct": {
+    "versionCode": 62,
+    "versionName": "4.7.3",
+    "tagName": "v4.7.3",
+    "apkUrl": "https://github.com/Ravindulakshan2393/DriveLens-releases/releases/download/v4.7.3/DriveLens-4.7.3-direct.apk",
+    "apkSize": 6741706,
+    "sha256": "6f4a099f516e4ef9eb429b915daf4d34721aef020767c1aa243bc15d19ffc58b"
   }
 }
